@@ -1,0 +1,6 @@
+# visdrone.yaml
+train: ../datasets/visdrone_yolo/images/train
+val: ../datasets/visdrone_yolo/images/val
+
+nc: 10
+names: ['pedestrian', 'people', 'bicycle', 'car', 'van', 'truck', 'tricycle', 'awning-tricycle', 'bus', 'motor']
